@@ -7,11 +7,13 @@ pages=(
     "$site_dir/products/index.html"
     "$site_dir/products/gatearwayman/index.html"
     "$site_dir/products/gatearway-mcp/index.html"
+    "$site_dir/governance-engine/index.html"
 )
 menu_paths=(
     "/products/"
     "/products/gatearwayman/"
     "/products/gatearway-mcp/"
+    "/governance-engine/"
 )
 
 for page in "${pages[@]}"; do
@@ -23,7 +25,7 @@ for page in "${pages[@]}"; do
     if ! perl -0777 -ne '
         my ($menu) = /<ul class="?nav-menu"?>(.*?)<\/ul>/s;
         exit 1 unless defined $menu;
-        for my $path (qw(/products/ /products/gatearwayman/ /products/gatearway-mcp/)) {
+        for my $path (qw(/products/ /products/gatearwayman/ /products/gatearway-mcp/ /governance-engine/)) {
             exit 1 if index($menu, $path) < 0;
         }
     ' "$page"; then

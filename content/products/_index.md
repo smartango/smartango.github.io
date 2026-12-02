@@ -11,6 +11,7 @@ We develop distinctive productive products designed to solve real-world infrastr
 
 - [Gatearway + MCP](/products/gatearway-mcp/): Define service entrypoints and expose them to AI agents through OAuth-protected MCP endpoints.
 - [GatearwayMan](/products/gatearwayman/): Manage application gateway services and request routing.
+- [Governance Engine](/governance-engine/): Install the GitHub App or copy reusable governance workflows.
 
 ## Join the Gatearway + MCP waiting list
 

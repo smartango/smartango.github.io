@@ -30,11 +30,16 @@ ignoreFiles = ['README\\.md$']
     name = 'Gatearway + MCP'
     url = '/products/gatearway-mcp/'
     weight = 4
+
+  [[menu.main]]
+    name = 'Governance Engine'
+    url = '/governance-engine/'
+    weight = 5
   
   [[menu.main]]
     name = 'Contact'
     url = '/#contact'
-    weight = 5
+    weight = 6
 
 [markup]
   [markup.goldmark]
